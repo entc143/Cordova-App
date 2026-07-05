@@ -29,10 +29,10 @@
         <!-- ── CleverTap credentials (Account ID: R57-R8W-557Z, Token: 0b2-a52) ── -->
         <meta-data
             android:name="CLEVERTAP_ACCOUNT_ID"
-            android:value="R57-R8W-557Z" />
+            android:value="R" />
         <meta-data
             android:name="CLEVERTAP_TOKEN"
-            android:value="0b2-a52" />
+            android:value="0" />
 
         <activity
             android:name=".MainActivity"
