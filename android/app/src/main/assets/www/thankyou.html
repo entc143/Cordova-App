@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' data: gap: https: 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *; img-src * data: content:; connect-src *;" />
+  <title>Thank You</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .display-section { width: 100%; padding: 0 20px 28px; box-sizing: border-box; }
+    .display-section-divider { width: calc(100% - 40px); margin: 0 20px 24px; border: none; border-top: 1px solid rgba(99,102,241,0.12); }
+    .section-label { font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: #3a3a5a; margin-bottom: 12px; text-align: center; }
+    .section-badge { display: inline-block; font-size: 9px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 2px 7px; border-radius: 20px; vertical-align: middle; margin-left: 6px; }
+    .badge-app  { background: rgba(99,102,241,0.15); color: #818cf8; }
+    .badge-web  { background: rgba(16,185,129,0.15); color: #34d399; }
+    .nd-loading { display: flex; flex-direction: column; gap: 10px; }
+    .nd-skeleton { height: 90px; border-radius: 14px; background: linear-gradient(90deg, #1a1a2e 25%, #23233a 50%, #1a1a2e 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
+    @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+    .nd-empty { text-align: center; padding: 16px; color: #3a3a5a; font-size: 12px; border: 1px dashed #2a2a4a; border-radius: 14px; }
+    .nd-banner { display: flex; align-items: center; border-radius: 16px; overflow: hidden; background: linear-gradient(135deg, #1a1a2e, #16213e); border: 1px solid rgba(99,102,241,0.2); box-shadow: 0 4px 20px rgba(0,0,0,0.3); cursor: pointer; transition: transform 0.15s ease; margin-bottom: 12px; }
+    .nd-banner:active { transform: scale(0.97); }
+    .nd-banner-image { width: 90px; height: 90px; object-fit: cover; flex-shrink: 0; }
+    .nd-banner-image-placeholder { width: 90px; height: 90px; flex-shrink: 0; background: linear-gradient(135deg, #6366f1, #8b5cf6); display: flex; align-items: center; justify-content: center; font-size: 28px; }
+    .nd-banner-body { flex: 1; padding: 12px 14px; overflow: hidden; }
+    .nd-banner-title { font-size: 14px; font-weight: 700; color: #e2e8f0; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nd-banner-message { font-size: 12px; color: #94a3b8; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .nd-banner-cta { font-size: 10px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #818cf8; margin-top: 6px; }
+    .nd-banner-arrow { padding-right: 14px; color: #4a4a6a; font-size: 18px; flex-shrink: 0; }
+    #ct-web-native-banner { width: 100%; min-height: 120px; border-radius: 16px; overflow: hidden; position: relative; }
+    .web-banner-fallback { width: 100%; min-height: 120px; border-radius: 16px; background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; border: 1px solid rgba(52,211,153,0.2); }
+    .web-banner-fallback-emoji { font-size: 32px; margin-bottom: 8px; }
+    .web-banner-fallback-title { font-size: 15px; font-weight: 700; color: #e2e8f0; margin-bottom: 4px; }
+    .web-banner-fallback-sub { font-size: 12px; color: #94a3b8; }
+    .web-kv-card { border-radius: 16px; overflow: hidden; background: linear-gradient(135deg, #0d1117, #161b22); border: 1px solid rgba(52,211,153,0.25); box-shadow: 0 4px 24px rgba(0,0,0,0.4); padding: 20px; margin-bottom: 12px; cursor: pointer; transition: transform 0.15s ease; position: relative; }
+    .web-kv-card:active { transform: scale(0.97); }
+    .web-kv-card-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; background: rgba(52,211,153,0.15); color: #34d399; margin-bottom: 10px; }
+    .web-kv-card-title { font-size: 16px; font-weight: 700; color: #f0f6fc; margin-bottom: 6px; }
+    .web-kv-card-message { font-size: 13px; color: #8b949e; line-height: 1.5; margin-bottom: 12px; }
+    .web-kv-card-cta { display: inline-block; padding: 9px 20px; border-radius: 50px; font-size: 12px; font-weight: 600; background: linear-gradient(135deg, #34d399, #059669); color: #fff; border: none; cursor: pointer; }
+    .web-kv-card-highlight { position: absolute; top: 16px; right: 16px; font-size: 28px; opacity: 0.15; }
+  </style>
+
+  <script type="text/javascript">
+    var clevertap = { event: [], profile: [], account: [], onUserLogin: [], notifications: [], privacy: [], spa: true };
+    clevertap.account.push({ "id": "R57-R8W-557Z" });
+    clevertap.privacy.push({ optOut: false, useIP: false });
+    (function () {
+      var wzrk = document.createElement('script'); wzrk.type = 'text/javascript'; wzrk.async = true;
+      wzrk.src = 'https://d2r1yp2w7bby2u.cloudfront.net/js/a.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(wzrk, s);
+    })();
+  </script>
+</head>
+<body>
+  <div class="thankyou-screen">
+    <div class="emoji-big">🎉</div>
+    <h1 class="thankyou-title">Thank You!</h1>
+    <p class="thankyou-subtitle">We appreciate you using the Counter Demo app. You're awesome!</p>
+
+    <div class="display-section">
+      <p class="section-label">Personalized for you <span class="section-badge badge-app">App SDK</span></p>
+      <div id="nd-loading" class="nd-loading">
+        <div class="nd-skeleton"></div>
+        <div class="nd-skeleton" style="opacity:0.6;height:70px;"></div>
+      </div>
+      <div id="nd-banners" style="display:none;"></div>
+      <div id="nd-empty" class="nd-empty" style="display:none;">No app banners available.</div>
+    </div>
+    <hr class="display-section-divider" />
+    <div class="display-section">
+      <p class="section-label">Featured offer <span class="section-badge badge-web">Web SDK</span></p>
+      <div id="ct-web-native-banner">
+        <div class="web-banner-fallback" id="web-banner-fallback">
+          <div class="web-banner-fallback-emoji">🎁</div>
+          <div class="web-banner-fallback-title">Special deals just for you</div>
+          <div class="web-banner-fallback-sub">Loading personalized offers…</div>
+        </div>
+      </div>
+    </div>
+    <hr class="display-section-divider" />
+    <div class="display-section">
+      <p class="section-label">Just for you <span class="section-badge badge-web">Web KV</span></p>
+      <div id="web-kv-loading" class="nd-loading"><div class="nd-skeleton" style="height:110px;"></div></div>
+      <div id="web-kv-container" style="display:none;"></div>
+      <div id="web-kv-empty" class="nd-empty" style="display:none;">No personalized offers right now.</div>
+    </div>
+    <button class="btn-back" onclick="window.location.href='index.html'">← Back to Counter</button>
+  </div>
+
+  <script src="js/webview_bridge.js"></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var thankYouProps = { screen: 'thankyou_webview', source: 'button_click', app: 'CounterDemo' };
+
+    // 1. Record event in Android SDK (via Bridge)
+    WebViewBridge.recordEvent('Thank You', thankYouProps);
+
+    // 2. Record event in Web SDK (To trigger Web Native Display)
+    if (typeof clevertap !== 'undefined') {
+       clevertap.event.push('Thank You', thankYouProps);
+       console.log('[Web SDK] Recorded Thank You event');
+    }
+
+    // 3. App Native Display setup
+    WebViewBridge.onDisplayUnitsLoaded(renderAppDisplayUnits);
+    WebViewBridge.getAllDisplayUnits(renderAppDisplayUnits);
+
+    setTimeout(function () {
+      var el = document.getElementById('nd-loading');
+      if (el && el.style.display !== 'none') {
+        el.style.display = 'none';
+        if (!document.getElementById('nd-banners').children.length) {
+          document.getElementById('nd-empty').style.display = 'block';
+        }
+      }
+    }, 5000);
+
+    // Web Native Display Listener
+    document.addEventListener('CT_web_native_display', function (event) {
+      console.log('[Web Native Display] Event fired:', event.detail);
+      var data = event.detail;
+      document.getElementById('web-kv-loading').style.display = 'none';
+      if (data && data.kv) {
+        renderWebKVBanner(data, {
+          badge: '⭐ Special',
+          title: data.kv.Title || 'Just for You',
+          message: data.kv.Message || 'We have a personalized offer waiting.',
+          cta: data.kv.CTA || 'View Details',
+          url: data.kv.URL || '',
+          emoji: '🎯'
+        });
+      }
+    });
+
+    setTimeout(function () {
+      if (document.getElementById('web-kv-loading').style.display !== 'none') {
+        document.getElementById('web-kv-loading').style.display = 'none';
+        if (!document.getElementById('web-kv-container').children.length) {
+          document.getElementById('web-kv-empty').style.display = 'block';
+        }
+      }
+    }, 6000);
+  });
+
+  function renderAppDisplayUnits(units) {
+    if (!units || units.length === 0) return;
+
+    console.log('[WebView] Rendering App Native Display units:', units.length);
+    document.getElementById('nd-loading').style.display = 'none';
+    document.getElementById('nd-empty').style.display = 'none';
+
+    var container = document.getElementById('nd-banners');
+    container.innerHTML = '';
+
+    units.forEach(function (unit) {
+      var contentList = unit.content || unit.contents || [];
+      var content = contentList[0] || {};
+
+      // Support for new Object format vs old String format in SDK 7.0
+      var getTxt = function(f, def) {
+        if (!f) return def;
+        return (typeof f === 'object') ? (f.text || f.replacements || def) : f;
+      };
+
+      var title = getTxt(content.title, 'Special Offer');
+      var message = getTxt(content.message || content.msg || content.m, 'Tap to explore');
+      var media = (content.media && typeof content.media === 'object') ? (content.media.url || '') : (content.media || '');
+
+      var actionUrl = '';
+      if (content.action && content.action.url) {
+        if (typeof content.action.url === 'object') {
+          actionUrl = (content.action.url.android && content.action.url.android.text) || content.action.url.text || '';
+        } else {
+          actionUrl = content.action.url;
+        }
+      }
+
+      var card = document.createElement('div');
+      card.className = 'nd-banner';
+      card.innerHTML = (media ? '<img class="nd-banner-image" src="' + escapeHtml(media) + '">' : '<div class="nd-banner-image-placeholder">🎯</div>') +
+        '<div class="nd-banner-body"><div class="nd-banner-title">' + escapeHtml(title) + '</div>' +
+        '<div class="nd-banner-message">' + escapeHtml(message) + '</div>' +
+        (actionUrl ? '<div class="nd-banner-cta">Learn more →</div>' : '') + '</div><div class="nd-banner-arrow">›</div>';
+
+      // Fix: Robust ID extraction (unitID is injected in Java, wzrk_id is in raw JSON)
+      var unitID = unit.unitID || unit.unit_id || unit.wzrk_id || '';
+      if (unitID) {
+        console.log('[WebView] Triggering view event for unitID:', unitID);
+        WebViewBridge.pushDisplayUnitViewedEventForID(unitID);
+      }
+
+      card.onclick = function() {
+        if (unitID) {
+          console.log('[WebView] Triggering click event for unitID:', unitID);
+          WebViewBridge.pushDisplayUnitClickedEventForID(unitID);
+        }
+        if (actionUrl) window.location.href = actionUrl;
+      };
+      container.appendChild(card);
+    });
+    container.style.display = 'block';
+  }
+
+  function renderWebKVBanner(data, opts) {
+    var container = document.getElementById('web-kv-container');
+    container.innerHTML = '<div class="web-kv-card"><div class="web-kv-card-highlight">' + escapeHtml(opts.emoji) + '</div>' +
+      '<div class="web-kv-card-badge">' + escapeHtml(opts.badge) + '</div><div class="web-kv-card-title">' + escapeHtml(opts.title) + '</div>' +
+      '<div class="web-kv-card-message">' + escapeHtml(opts.message) + '</div><button class="web-kv-card-cta">' + escapeHtml(opts.cta) + '</button></div>';
+
+    fireWhenReady(function () { clevertap.renderNotificationViewed(data); });
+    container.onclick = function() {
+      fireWhenReady(function () { clevertap.renderNotificationClicked(data); });
+      if (opts.url) window.location.href = opts.url;
+    };
+    container.style.display = 'block';
+  }
+
+  function fireWhenReady(fn, a) {
+    a = a || 0;
+    if (typeof clevertap !== 'undefined' && clevertap.renderNotificationViewed) fn();
+    else if (a < 20) setTimeout(function() { fireWhenReady(fn, a + 1); }, 100);
+  }
+
+  function escapeHtml(s) { return s ? String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;') : ''; }
+  </script>
+</body>
+</html>

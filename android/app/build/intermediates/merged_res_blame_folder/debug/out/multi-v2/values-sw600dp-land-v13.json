@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.counterdemo.app-mergeDebugResources-37:/values-sw600dp-land-v13/values-sw600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "/Users/sachin.gajbhiye/.gradle/caches/transforms-3/9cb86cbf3eb28a88cfb13a3f7f2d524b/transformed/jetified-clevertap-android-sdk-7.0.0/res/values-sw600dp-land-v13/values-sw600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,95,146,199,259,320,379,437,496,553,607",
+                        "endColumns": "39,50,52,59,60,58,57,58,56,53,51",
+                        "endOffsets": "90,141,194,254,315,374,432,491,548,602,654"
+                    }
+                }
+            ]
+        }
+    ]
+}

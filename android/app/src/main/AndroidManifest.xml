@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ── Permissions (as required by CleverTap Cordova docs) ── -->
+    <!-- Required: send events to CleverTap -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Recommended: smart data-flush timing -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Recommended: wake device for delivery -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!--
+        android:name="com.clevertap.android.sdk.Application"
+        Sets CleverTap's Application class so it captures lifecycle events,
+        notification opens, deep links, and in-app notifications correctly.
+        (Required per CleverTap Cordova Quick Start Guide)
+    -->
+    <application
+        android:name="com.clevertap.android.sdk.Application"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.NoActionBar"
+        android:hardwareAccelerated="true"
+        android:usesCleartextTraffic="true">
+
+        <!-- ── CleverTap credentials (Account ID: R57-R8W-557Z, Token: 0b2-a52) ── -->
+        <meta-data
+            android:name="CLEVERTAP_ACCOUNT_ID"
+            android:value="R57-R8W-557Z" />
+        <meta-data
+            android:name="CLEVERTAP_TOKEN"
+            android:value="0b2-a52" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

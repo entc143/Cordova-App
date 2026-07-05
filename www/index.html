@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' data: gap: 'unsafe-inline'; style-src 'self' 'unsafe-inline'; media-src *; img-src 'self' data: content:;" />
+  <title>Counter Demo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="home-screen">
+
+    <p class="title">Auto Counter</p>
+
+    <div class="counter-display">
+      <div class="counter-ring running" id="counter-ring">
+        <div style="text-align:center;">
+          <div id="counter-value">0</div>
+          <div id="status-label">COUNTING</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="button-row">
+      <!-- Button 1: Stop / Resume counter + trigger CleverTap onUserLogin -->
+      <button class="btn btn-stop" id="btn-stop" onclick="handleStopResume()">
+        Stop
+      </button>
+      <!-- Button 2: Navigate to Thank You WebView page -->
+      <button class="btn btn-thankyou" onclick="handleThankYou()">
+        Thank You
+      </button>
+    </div>
+
+  </div>
+
+  <!-- WebView Bridge must load before app.js so WebViewBridge is defined -->
+  <script src="js/webview_bridge.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

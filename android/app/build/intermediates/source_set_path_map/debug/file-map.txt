@@ -1,0 +1,42 @@
+com.example.counterdemo.app-core-runtime-2.2.0-0 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/00e51715982b78af096ea2b29d7737a5/transformed/core-runtime-2.2.0/res
+com.example.counterdemo.app-jetified-emoji2-views-helper-1.2.0-1 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/06bef2c48a1388182723082ee3ca27f0/transformed/jetified-emoji2-views-helper-1.2.0/res
+com.example.counterdemo.app-lifecycle-livedata-core-2.6.1-2 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/0d9a8031e0f4e09347bdd3318aa5400c/transformed/lifecycle-livedata-core-2.6.1/res
+com.example.counterdemo.app-jetified-lifecycle-service-2.6.1-3 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/10395780d5b9628f8ddfef5db5cf8ddc/transformed/jetified-lifecycle-service-2.6.1/res
+com.example.counterdemo.app-constraintlayout-2.0.1-4 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/1058d4dc6b16423d5472cb05af0d8a55/transformed/constraintlayout-2.0.1/res
+com.example.counterdemo.app-fragment-1.6.2-5 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/17fb37b4516608eb01680cd2a862bcd1/transformed/fragment-1.6.2/res
+com.example.counterdemo.app-transition-1.2.0-6 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/2688ef3ea6e6e427bb763c581a4ea0f9/transformed/transition-1.2.0/res
+com.example.counterdemo.app-jetified-appcompat-resources-1.6.1-7 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/273aad534e3fc4832a3bc3590781669e/transformed/jetified-appcompat-resources-1.6.1/res
+com.example.counterdemo.app-jetified-annotation-experimental-1.3.0-8 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/2d8a610719c086ad8d2a7b81fb08630a/transformed/jetified-annotation-experimental-1.3.0/res
+com.example.counterdemo.app-jetified-firebase-common-20.1.1-9 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/2e266d052c9bbb1245dfda0488bce102/transformed/jetified-firebase-common-20.1.1/res
+com.example.counterdemo.app-recyclerview-1.3.1-10 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/30cb81c9c8899be0074109a2ee732172/transformed/recyclerview-1.3.1/res
+com.example.counterdemo.app-appcompat-1.6.1-11 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/325647bcc56b267234c89550169b04cc/transformed/appcompat-1.6.1/res
+com.example.counterdemo.app-material-1.11.0-12 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/375d77e3bac5523f6a4d9c17a7b2806c/transformed/material-1.11.0/res
+com.example.counterdemo.app-jetified-firebase-messaging-23.0.6-13 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/40785118c23574bcd1f195264da99522/transformed/jetified-firebase-messaging-23.0.6/res
+com.example.counterdemo.app-jetified-activity-1.8.0-14 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/44cca806ce7b0a80822ea1332ac9a47d/transformed/jetified-activity-1.8.0/res
+com.example.counterdemo.app-coordinatorlayout-1.1.0-15 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/4dd287c9e959375dcd5b85d1a2ea3286/transformed/coordinatorlayout-1.1.0/res
+com.example.counterdemo.app-jetified-lifecycle-process-2.6.1-16 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/54d0af492c7aef2bb735c053b834b579/transformed/jetified-lifecycle-process-2.6.1/res
+com.example.counterdemo.app-core-1.12.0-17 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/606cc34df7cdbd73aa5e87d0916f75fd/transformed/core-1.12.0/res
+com.example.counterdemo.app-lifecycle-livedata-2.6.1-18 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/6840225e4d6337057c5406a5126237d8/transformed/lifecycle-livedata-2.6.1/res
+com.example.counterdemo.app-jetified-play-services-base-18.0.1-19 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/6ca269b6b8953d6d9778eb45bc262065/transformed/jetified-play-services-base-18.0.1/res
+com.example.counterdemo.app-jetified-viewpager2-1.1.0-beta02-20 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/713fa34b7934cd106f7af24b7c871473/transformed/jetified-viewpager2-1.1.0-beta02/res
+com.example.counterdemo.app-jetified-play-services-basement-18.0.0-21 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/8202fc45f79b48caf5969adad5b75309/transformed/jetified-play-services-basement-18.0.0/res
+com.example.counterdemo.app-cardview-1.0.0-22 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/82a5c5a65c7b536c87d9f811caae18d2/transformed/cardview-1.0.0/res
+com.example.counterdemo.app-jetified-savedstate-1.2.1-23 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/8b48d9a1197a83570f6bb7952b8a480a/transformed/jetified-savedstate-1.2.1/res
+com.example.counterdemo.app-jetified-startup-runtime-1.1.1-24 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/929f9fa80841e5d7d97393a6896db7a1/transformed/jetified-startup-runtime-1.1.1/res
+com.example.counterdemo.app-jetified-core-ktx-1.12.0-25 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/96fef0230679b1042d62397965bc7268/transformed/jetified-core-ktx-1.12.0/res
+com.example.counterdemo.app-jetified-clevertap-android-sdk-7.0.0-26 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/9cb86cbf3eb28a88cfb13a3f7f2d524b/transformed/jetified-clevertap-android-sdk-7.0.0/res
+com.example.counterdemo.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-27 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/c42e04c8ebb28f0e4002b7a2fc82beef/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.1/res
+com.example.counterdemo.app-lifecycle-runtime-2.6.1-28 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/c7e17e37a5320930873d60815f459bf6/transformed/lifecycle-runtime-2.6.1/res
+com.example.counterdemo.app-jetified-emoji2-1.2.0-29 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/cd0e31776a03b70e2d22563fb2144838/transformed/jetified-emoji2-1.2.0/res
+com.example.counterdemo.app-work-runtime-2.7.1-30 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/d1cb07f63e4fc6c2017e292623846fcd/transformed/work-runtime-2.7.1/res
+com.example.counterdemo.app-lifecycle-viewmodel-2.6.1-31 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/de7146ccfa72f9edb394decd215ced33/transformed/lifecycle-viewmodel-2.6.1/res
+com.example.counterdemo.app-jetified-profileinstaller-1.3.0-32 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/e4974d1565457fa4eab9bb90b299f5b8/transformed/jetified-profileinstaller-1.3.0/res
+com.example.counterdemo.app-drawerlayout-1.1.1-33 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/ed3d2cbbd0b7adc69330f4f5d5203a98/transformed/drawerlayout-1.1.1/res
+com.example.counterdemo.app-jetified-customview-poolingcontainer-1.0.0-34 /Users/sachin.gajbhiye/.gradle/caches/transforms-3/f70414e7656dffaa563fcba9e5ff730b/transformed/jetified-customview-poolingcontainer-1.0.0/res
+com.example.counterdemo.app-pngs-35 /Users/sachin.gajbhiye/Claude/Projects/Cordova App/android/app/build/generated/res/pngs/debug
+com.example.counterdemo.app-resValues-36 /Users/sachin.gajbhiye/Claude/Projects/Cordova App/android/app/build/generated/res/resValues/debug
+com.example.counterdemo.app-packageDebugResources-37 /Users/sachin.gajbhiye/Claude/Projects/Cordova App/android/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.counterdemo.app-packageDebugResources-38 /Users/sachin.gajbhiye/Claude/Projects/Cordova App/android/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.counterdemo.app-merged_res-39 /Users/sachin.gajbhiye/Claude/Projects/Cordova App/android/app/build/intermediates/merged_res/debug
+com.example.counterdemo.app-debug-40 /Users/sachin.gajbhiye/Claude/Projects/Cordova App/android/app/src/debug/res
+com.example.counterdemo.app-main-41 /Users/sachin.gajbhiye/Claude/Projects/Cordova App/android/app/src/main/res
